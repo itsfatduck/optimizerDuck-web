@@ -1,7 +1,7 @@
 # robots.txt for optimizerDuck
-# https://optimizerduck.vercel.app
+# https://optimizerduck.app
 
 User-agent: *
 Allow: /
 
-Sitemap: https://optimizerduck.vercel.app/sitemap.xml
+Sitemap: https://optimizerduck.app/sitemap.xml

@@ -2,7 +2,7 @@ import { defineConfig } from "vitepress";
 import { fileURLToPath, URL } from "node:url";
 import { config as enConfig, searchLocale as searchLocaleEn } from "./config/en";
 
-const PROD_URL = "https://optimizerduck.vercel.app";
+const PROD_URL = "https://optimizerduck.app";
 
 // Per-page default descriptions for pages without explicit frontmatter description
 const PAGE_DESCRIPTIONS: Record<string, string> = {
@@ -68,6 +68,8 @@ export default defineConfig({
   title: "optimizerDuck",
   titleTemplate: ":title - optimizerDuck",
   ignoreDeadLinks: true,
+  // Repo meta files are not website pages: keep them out of the build and sitemap
+  srcExclude: ["README.md", "AGENTS.md"],
   lastUpdated: true,
   cleanUrls: true,
   metaChunk: true,
@@ -433,7 +435,18 @@ export default defineConfig({
     ...enConfig,
   },
 
+  markdown: {
+    // Lazy-load images so off-screen screenshots never block first paint
+    image: {
+      lazyLoading: true,
+    },
+  },
+
   vite: {
+    build: {
+      // Skip gzip size reporting during build; Cloudflare compresses at the edge
+      reportCompressedSize: false,
+    },
     resolve: {
       alias: ["VPNavBarMenu", "VPNavScreenMenu", "VPFooter", "VPFeature"].map(
         (componentName) => ({

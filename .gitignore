@@ -163,6 +163,11 @@ yarn-error.log
 .vitepress/dist
 .vitepress/cache
 
+### Cloudflare / Wrangler ###
+.wrangler/
+.dev.vars
+.dev.vars.*
+
 
 # End of https://www.toptal.com/developers/gitignore/api/vue,vuejs,node
 

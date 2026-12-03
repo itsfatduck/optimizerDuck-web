@@ -2,7 +2,9 @@
   "scripts": {
     "docs:dev": "vitepress dev",
     "docs:build": "vitepress build",
-    "docs:preview": "vitepress preview"
+    "docs:preview": "vitepress preview",
+    "deploy": "vitepress build && wrangler deploy",
+    "preview:cf": "wrangler dev"
   },
   "devDependencies": {
     "@types/node": "^25.9.1",
@@ -13,8 +15,6 @@
   },
   "dependencies": {
     "@lucide/vue": "^1.21.0",
-    "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
     "markdown-it": "^14.2.0",
     "qrcode": "^1.5.4"
   }

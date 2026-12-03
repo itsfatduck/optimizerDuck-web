@@ -1,0 +1,38 @@
+# Cloudflare static asset headers (copied to .vitepress/dist by VitePress)
+# Docs: https://developers.cloudflare.com/workers/static-assets/headers/
+
+# Fingerprinted build output (JS/CSS/fonts/images emitted by Vite) never changes
+# for a given URL, so it can be cached forever by browsers and the edge.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Media in public/ is not fingerprinted: cache for a week, then revalidate in
+# the background so a replaced image shows up on the next navigation.
+/*.webp
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*.ico
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*/*.webp
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*/*/*.webp
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*/*.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Content-Type: application/xml
+
+/robots.txt
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# Everything else (HTML) keeps the default must-revalidate policy; add security
+# hardening on top of it.
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

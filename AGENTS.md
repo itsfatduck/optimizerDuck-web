@@ -5,7 +5,7 @@
 VitePress documentation website for optimizerDuck - a Windows optimization tool.
 
 **Stack**: VitePress + Vue 3 + TypeScript  
-**Deployment**: Vercel  
+**Deployment**: Cloudflare Workers (static assets via `wrangler`)  
 **Package Manager**: npm (or bun)
 
 ## Commands
@@ -13,7 +13,9 @@ VitePress documentation website for optimizerDuck - a Windows optimization tool.
 ```bash
 npm run docs:dev      # Start dev server (http://localhost:5173)
 npm run docs:build   # Production build
-npm run docs:preview # Preview production build
+npm run docs:preview # Preview production build (Vite)
+npm run preview:cf   # Preview the real Cloudflare runtime (wrangler dev)
+npm run deploy       # Build + deploy to Cloudflare Workers
 ```
 
 ## Architecture
@@ -22,7 +24,7 @@ npm run docs:preview # Preview production build
 - `.vitepress/` - VitePress config and theme
   - `config.mts` - Main config entry
   - `config/en.ts` - English locale config
-  - `theme/Layout.vue` - Custom theme with Vercel analytics
+  - `theme/Layout.vue` - Custom theme layout
 - `public/` - Static assets (favicon, images)
 
 ## Custom Skills
@@ -35,7 +37,14 @@ This repo has installed skills for documentation and UI work:
 
 ## Build Output
 
-Production build outputs to `.vitepress/dist/` - this is the deploy target for Vercel.
+Production build outputs to `.vitepress/dist/` - this is the deploy target for Cloudflare.
+
+## Cloudflare deployment
+
+- `wrangler.jsonc` - Workers static assets config (`html_handling`, `not_found_handling`, custom domain)
+- `public/_headers` - cache and security headers, copied into `.vitepress/dist/` at build time
+- Site is served as pure static assets from Cloudflare's edge (no Worker script)
+- `cleanUrls: true` in VitePress pairs with `html_handling: auto-trailing-slash`
 
 ## Verification
 

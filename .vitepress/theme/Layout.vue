@@ -3,35 +3,7 @@ import DefaultTheme from "vitepress/theme";
 import { onMounted } from "vue";
 import HeroBadges from "./components/HeroBadges.vue";
 
-// Analytics + Speed Insights: idle-deferred so they never compete with LCP on load.
-function injectVercelVitals() {
-  let done = false;
-  const run = async () => {
-    if (done) return;
-    done = true;
-    try {
-      const { inject: injectAnalytics } = await import("@vercel/analytics");
-      injectAnalytics();
-    } catch {
-      /* analytics blocked or offline, skip */
-    }
-    try {
-      const { injectSpeedInsights } = await import("@vercel/speed-insights");
-      injectSpeedInsights();
-    } catch {
-      /* speed insights blocked or offline, skip */
-    }
-  };
-  if (typeof window === "undefined") return;
-  if ("requestIdleCallback" in window) {
-    window.requestIdleCallback(run, { timeout: 8000 });
-  } else {
-    setTimeout(run, 4000);
-  }
-}
-
 onMounted(() => {
-  injectVercelVitals();
   // Restore functional transitions when OS-level reduced motion triggers VitePress's base.css universal 0s duration kill.
   if (typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     for (let s = 0; s < document.styleSheets.length; s++) {
