@@ -40,6 +40,16 @@ features:
     details: Optimize your PC with essential Windows tweaks, gaming enhancements, and privacy controls. Includes built-in utilities for startup management, scheduled tasks, and system customization.
 ---
 
+<div class="home-section home-section--notice">
+  <div class="site-notice">
+    <span class="site-notice__icon"><Icon name="shield-exclamation" :size="18" /></span>
+    <p class="site-notice__text">
+      <strong>optimizerduck.app is the only official website.</strong>
+      Every other domain is a fake copy, not built or maintained by me. Download from this site or the official GitHub repository <a href="https://github.com/itsfatduck/optimizerDuck" target="_blank" rel="noopener">itsfatduck/optimizerDuck</a>.
+    </p>
+  </div>
+</div>
+
 <div class="home-section">
   <h2 class="home-section__title">Thanks to all contributors</h2>
   <ContributorMarquee :repo="'itsfatduck/optimizerDuck'" />
@@ -109,6 +119,52 @@ features:
   font-size: 0.9rem;
   color: var(--vp-c-text-2);
   margin-bottom: 1.5rem;
+}
+
+/* ── Official site notice ── */
+.home-section--notice {
+  margin-bottom: 0;
+  max-width: 1152px;
+}
+
+.site-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  padding: 1.05rem 1.2rem;
+  text-align: left;
+  background: var(--vp-c-bg-soft);
+  border-radius: 8px;
+}
+
+.site-notice__icon {
+  flex: none;
+  display: flex;
+  color: var(--vp-c-text-3);
+  margin-top: 2px;
+}
+
+.site-notice__text {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: var(--vp-c-text-2);
+}
+
+.site-notice__text strong {
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+
+.site-notice__text a {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s;
+}
+
+.site-notice__text a:hover {
+  color: var(--vp-c-brand-2);
 }
 
 /* ── Donation Grid ── */
