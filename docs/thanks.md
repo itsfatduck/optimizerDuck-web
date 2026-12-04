@@ -23,6 +23,10 @@ These generous people have donated to support the project:
   <SupporterCard name="Laymond" />
   <SupporterCard name="Germdemonizer" />
   <SupporterCard name="ElderGeek" />
+  <SupporterCard name="EvaColli" />
+  <SupporterCard name="Hello" />
+  <SupporterCard name="winuser" />
+  <SupporterCard name="Brad" />
 
 </div>
 
