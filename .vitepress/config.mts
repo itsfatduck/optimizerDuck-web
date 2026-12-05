@@ -64,9 +64,44 @@ const PAGE_DESCRIPTIONS: Record<string, string> = {
     "Meet the supporters who made optimizerDuck possible. Thank you to everyone who donated, contributed, and supported the project.",
 };
 
+// Unique SEO titles per page. No "- optimizerDuck" suffix: the brand is
+// already in the title where it matters, and repeating it wastes SERP space.
+const SEO_TITLES: Record<string, string> = {
+  index: "optimizerDuck: Free Windows Optimization Tool for Windows 10 & 11",
+  "docs/download": "Download optimizerDuck for Windows 10 & 11",
+  "docs/changelog": "optimizerDuck Changelog & Release History",
+  "docs/community": "optimizerDuck Community on Discord & GitHub",
+  "docs/thanks": "optimizerDuck Supporters & Contributors",
+  "docs/features/optimize": "Windows Optimization Tweaks for Gaming, Privacy & Speed",
+  "docs/features/customize": "Windows Customization: Taskbar, Explorer & Desktop Tweaks",
+  "docs/features/bloatware": "Remove Windows Bloatware & Pre-installed Apps",
+  "docs/features/startup-manager": "Windows Startup Manager: Speed Up Boot Time",
+  "docs/features/scheduled-tasks": "Windows Scheduled Tasks: Disable Unneeded Jobs",
+  "docs/features/disk-cleanup": "Windows Disk Cleanup: Free Space Safely",
+  "docs/guides/getting-started": "Getting Started with optimizerDuck",
+  "docs/guides/why-optimize-windows": "Why Optimize Windows? Benefits & Risks",
+  "docs/guides/how-it-works": "How optimizerDuck Works",
+  "docs/guides/best-practices": "Safe Windows Optimization Best Practices",
+  "docs/guides/uninstall": "Uninstall optimizerDuck & Revert Changes",
+  "docs/faq/general": "optimizerDuck FAQ: Safety, Privacy & Support",
+  "docs/faq/optimizing": "Optimizing Windows FAQ: Performance, FPS & Risks",
+  "docs/faq/compatibility": "optimizerDuck Compatibility & Conflicts",
+  "docs/faq/troubleshooting": "optimizerDuck Troubleshooting Guide",
+  "docs/faq/troubleshooting/smartscreen": "Fix the Windows SmartScreen Warning",
+  "docs/faq/troubleshooting/antivirus": "Fix Antivirus False Positives for optimizerDuck",
+  "docs/faq/troubleshooting/download": "Fix optimizerDuck Download Problems",
+  "docs/faq/troubleshooting/app-wont-open": "Fix optimizerDuck Won't Open or Crashes",
+  "docs/faq/troubleshooting/slow-performance": "Fix optimizerDuck Running Slowly",
+  "docs/faq/troubleshooting/revert-changes": "Revert optimizerDuck Changes & Restore Windows",
+  "docs/contribute/overview": "Contribute to optimizerDuck",
+  "docs/contribute/contributors": "optimizerDuck Contributors",
+  "docs/contribute/support-me": "Support optimizerDuck Development",
+  "docs/contribute/website-development": "optimizerDuck Website Development",
+};
+
 export default defineConfig({
   title: "optimizerDuck",
-  titleTemplate: ":title - optimizerDuck",
+  titleTemplate: false,
   ignoreDeadLinks: true,
   // Repo meta files are not website pages: keep them out of the build and sitemap
   srcExclude: ["README.md", "AGENTS.md"],
@@ -104,7 +139,6 @@ export default defineConfig({
     ["link", { rel: "icon", href: "/favicon.ico", sizes: "any" }],
     ["link", { rel: "icon", href: "/icon.webp", type: "image/webp" }],
     ["link", { rel: "apple-touch-icon", href: "/apple-touch-icon.png", sizes: "180x180" }],
-    ["link", { rel: "preload", href: "/icon.webp", as: "image", type: "image/webp" }],
 
     // Meta - Theme & Viewport (Amber-gold brand color for Discord embed sidebar accent)
     ["meta", { name: "theme-color", content: "#d89b1d" }],
@@ -159,14 +193,14 @@ export default defineConfig({
     ["meta", { property: "og:image:type", content: "image/png" }],
     ["meta", { property: "og:image:width", content: "1200" }],
     ["meta", { property: "og:image:height", content: "630" }],
-    ["meta", { property: "og:image:alt", content: "optimizerDuck - Free Open-Source Windows Optimization Tool" }],
+    ["meta", { property: "og:image:alt", content: "optimizerDuck: Free, open-source Windows optimization tool" }],
 
     // SEO - Twitter Card (summary_large_image with 1200x630 banner)
     ["meta", { name: "twitter:card", content: "summary_large_image" }],
     ["meta", { name: "twitter:site", content: "@itsfatduck" }],
     ["meta", { name: "twitter:creator", content: "@itsfatduck" }],
     ["meta", { name: "twitter:image", content: `${PROD_URL}/og.png` }],
-    ["meta", { name: "twitter:image:alt", content: "optimizerDuck - Free Open-Source Windows Optimization Tool" }],
+    ["meta", { name: "twitter:image:alt", content: "optimizerDuck: Free, open-source Windows optimization tool" }],
 
     // SEO - Structured Data (JSON-LD) - Organization + SoftwareApplication
     [
@@ -195,7 +229,7 @@ export default defineConfig({
             description:
               "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
             url: PROD_URL,
-            image: `${PROD_URL}/icon.webp`,
+            image: `${PROD_URL}/og.png`,
             downloadUrl: "https://github.com/itsfatduck/optimizerDuck/releases/latest",
             softwareHelp: {
               "@id": `${PROD_URL}/docs/guides/getting-started`,
@@ -222,14 +256,6 @@ export default defineConfig({
             publisher: {
               "@id": `${PROD_URL}/#organization`,
             },
-            potentialAction: {
-              "@type": "SearchAction",
-              target: {
-                "@type": "EntryPoint",
-                urlTemplate: `${PROD_URL}/?q={search_term_string}`,
-              },
-              "query-input": "required name=search_term_string",
-            },
           },
         ],
       }),
@@ -249,10 +275,8 @@ export default defineConfig({
     const pageId = pageData.relativePath.replace(/\.md$/, "");
     const canonicalUrl = `${PROD_URL}/${pageId === "index" ? "" : pageId}`;
     const rawTitle = pageData.frontmatter.title || pageData.title || "optimizerDuck";
-    const formattedTitle =
-      pageId === "index"
-        ? "optimizerDuck - Free Open-Source Windows Optimization Tool"
-        : `${rawTitle} | optimizerDuck`;
+    const formattedTitle = SEO_TITLES[pageId] ?? rawTitle;
+    pageData.title = formattedTitle;
     const pageDesc =
       pageData.frontmatter.description ||
       PAGE_DESCRIPTIONS[pageId] ||
@@ -261,13 +285,19 @@ export default defineConfig({
     // Per-page Open Graph image (page-specific screenshot or 1200x630 banner)
     let ogImageUrl = `${PROD_URL}/og.png`;
     let ogImageType = "image/png";
-    let ogImageWidth = "1200";
-    let ogImageHeight = "630";
+    let ogImageAlt = "optimizerDuck: Free, open-source Windows optimization tool";
+    // Only the default banner has known dimensions. Omit width/height for
+    // custom images instead of claiming the banner size for every image.
+    let ogImageWidth: string | undefined = "1200";
+    let ogImageHeight: string | undefined = "630";
 
     if (pageData.frontmatter.image) {
       const img = pageData.frontmatter.image;
       ogImageUrl = img.startsWith("http") ? img : `${PROD_URL}${img.startsWith("/") ? "" : "/"}${img}`;
       if (ogImageUrl.endsWith(".webp")) ogImageType = "image/webp";
+      ogImageAlt = formattedTitle;
+      ogImageWidth = undefined;
+      ogImageHeight = undefined;
     }
 
     pageData.frontmatter.head ??= [];
@@ -307,17 +337,21 @@ export default defineConfig({
       "meta",
       { property: "og:image:type", content: ogImageType },
     ]);
+    if (ogImageWidth) {
+      pageData.frontmatter.head.push([
+        "meta",
+        { property: "og:image:width", content: ogImageWidth },
+      ]);
+    }
+    if (ogImageHeight) {
+      pageData.frontmatter.head.push([
+        "meta",
+        { property: "og:image:height", content: ogImageHeight },
+      ]);
+    }
     pageData.frontmatter.head.push([
       "meta",
-      { property: "og:image:width", content: ogImageWidth },
-    ]);
-    pageData.frontmatter.head.push([
-      "meta",
-      { property: "og:image:height", content: ogImageHeight },
-    ]);
-    pageData.frontmatter.head.push([
-      "meta",
-      { property: "og:image:alt", content: `${formattedTitle} - ${pageDesc.slice(0, 80)}` },
+      { property: "og:image:alt", content: ogImageAlt },
     ]);
 
     // Per-page Twitter tags
@@ -364,7 +398,10 @@ export default defineConfig({
         breadcrumbItems.push({
           "@type": "ListItem",
           position: i + 2,
-          name: parts[i].replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
+          name:
+            i === parts.length - 1
+              ? rawTitle
+              : parts[i].replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
           item: `${PROD_URL}${accumulated}`,
         });
       }
@@ -407,6 +444,12 @@ export default defineConfig({
         }),
       ]);
     }
+  },
+
+  // The synthetic 404 page bypasses transformPageData, so handle it here.
+  transformHead({ pageData }) {
+    if (!pageData.isNotFound) return [];
+    return [["meta", { name: "robots", content: "noindex, follow" }]];
   },
 
   themeConfig: {

@@ -1,7 +1,40 @@
 # robots.txt for optimizerDuck
 # https://optimizerduck.app
+# Allow every search crawler so the site can be indexed by Google, Bing,
+# DuckDuckGo, Baidu, Yandex, Apple, Mojeek, Naver, and other engines.
+# Pages, scripts, styles, and images must stay crawlable for rendering.
 
 User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: BaiduSpider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: MojeekBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: Sogou web spider
 Allow: /
 
 Sitemap: https://optimizerduck.app/sitemap.xml
