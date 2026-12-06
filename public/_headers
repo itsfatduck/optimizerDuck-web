@@ -1,24 +1,23 @@
-# Cloudflare static asset headers (copied to .vitepress/dist by VitePress)
-# Docs: https://developers.cloudflare.com/workers/static-assets/headers/
+# Cloudflare Workers static-assets headers. See public/robots.txt for crawl rules.
+# Fingerprinted build output under /assets/ is immutable. Public media is not
+# fingerprinted, so it gets a week of cache plus stale-while-revalidate.
 
-# Fingerprinted build output (JS/CSS/fonts/images emitted by Vite) never changes
-# for a given URL, so it can be cached forever by browsers and the edge.
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Media in public/ is not fingerprinted: cache for a week, then revalidate in
-# the background so a replaced image shows up on the next navigation.
 /*.webp
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
 /*.png
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
 /*.ico
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
-/*/*.webp
+
+/features/*/*.webp
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
-/*/*/*.webp
-  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
-/*/*.png
+
+/guides/*/*.webp
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 
 /sitemap.xml
@@ -28,8 +27,6 @@
 /robots.txt
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
-# Everything else (HTML) keeps the default must-revalidate policy; add security
-# hardening on top of it.
 /*
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
   X-Content-Type-Options: nosniff
