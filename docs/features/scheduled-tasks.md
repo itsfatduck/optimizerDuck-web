@@ -1,5 +1,5 @@
 ---
-description: "Manage Windows Scheduled Tasks with optimizerDuck. Disable or remove unnecessary automated processes from third-party apps to improve system performance."
+description: "Manage Windows Scheduled Tasks with optimizerDuck. Review, run, stop, enable, disable, or delete scheduled tasks."
 ---
 
 # Scheduled Tasks
@@ -19,9 +19,9 @@ This is useful for maintenance like backups and updates. But many third-party ap
   caption="Scheduled Tasks"
 />
 
-In the **Scheduled Tasks** view, you can see all automated processes on your system. Instead of using the complex Windows Task Scheduler app, optimizerDuck shows everything you need in a clean interface.
+In the **Scheduled Tasks** view, you can browse tasks that Windows exposes to the app. Use the filter to show Microsoft tasks.
 
-To turn off a task, find it in the list and click the **toggle switch** on the left. The switch turns gray, and the task stops running on its schedule.
+To turn off a task, find it in the list and click the **toggle switch** on its row. Disabling the task prevents future scheduled runs.
 
 To turn it back on, just flip the switch again. That's it!
 
@@ -35,7 +35,7 @@ When a task is disabled (toggled off), the **Start** and **Stop** action buttons
 
 Sometimes disabling a task is not enough, especially if it belongs to an app you already uninstalled. In these cases, you can delete the task entirely.
 
-Find the task and click the **trash icon** on its card. optimizerDuck will ask for confirmation first. Click confirm, and the task is permanently removed.
+Find the task and click the **trash icon** on its card. optimizerDuck will ask for confirmation first. Confirm if you want Windows to delete the task, then check the result.
 
 ## Be careful
 

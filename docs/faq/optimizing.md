@@ -14,15 +14,13 @@ New to Windows optimization? Read our [Why Optimize Windows](/docs/guides/why-op
 
 ## Does optimizerDuck actually improve performance, reduce latency, or speed up my network?
 
-It can help. Every optimization is researched from well-known tools, community guides, and hardware vendor recommendations. Nothing is AI-generated or made up. Each tweak addresses a real Windows setting that is set conservatively by default (service host grouping, GPU power states, network throttling, process scheduling).
+The result depends on your hardware, Windows build, and workload. Open **Details** to see what a tweak targets and its sources. A documented setting can change Windows behavior without producing a measurable performance improvement.
 
-There are no fake registry hacks. Every change has a documented purpose backed by community testing and vendor docs.
-
-The app covers over 30 tweaks across 6 categories: Performance, Privacy, GPU, Power, Bloatware and Services, and User Experience.
+v2.30.0 includes [62 optimizations across seven categories](/docs/features/optimize).
 
 ## How are these optimizations applied?
 
-The optimizations are not magic. We built services that safely modify Registry keys, adjust Windows service startup modes, and run shell commands. Everything is tested before release.
+The optimizations are not magic. Depending on the optimization, optimizerDuck edits Registry entries, adjusts service startup modes, or runs system commands. See **Details** for what each optimization targets.
 
 Every optimization has a clear name and description so you know exactly what it does before applying it.
 
@@ -51,20 +49,17 @@ Optimizing Windows can be risky if not done correctly. Common risks include:
 
 ## Can I double my FPS with this application?
 
-Probably not double, but your games will feel noticeably smoother! Optimization helps by freeing up CPU and RAM, reducing latency, and stopping random stutters.
-
-You will notice your system feeling faster, and games may gain extra, more stable FPS because your PC isn't wasting resources on background tasks. Just remember: software tweaks cannot replace hardware upgrades like a faster graphics card or CPU.
+The release gives no FPS estimate. To measure an effect, compare the same game, settings, and workload before and after the change.
 
 ## Where do these optimizations come from?
 
-Most of the optimizations included here are researched from online sources including Reddit, YouTube, Discord, WinUtil, and other optimization websites. We test them before adding them to the app.
+Each optimization lists its own references in **Details**.
 
 ## Why does Task Manager show 100% CPU after applying the power plan?
 
-This is a known Task Manager display bug triggered by non-default power plans. It incorrectly reports 100% CPU on some systems while actual load is normal.
+A 100% reading was reported after applying the power plan. Check the actual CPU load with a second monitor.
 
-- **Visual only:** does not affect real performance or cause overheating.
-- If unwanted, toggle off the custom power plan optimization.
+- If unwanted, turn off the custom power plan optimization when a backup is available.
 
 This issue is tracked as [GitHub issue #29](https://github.com/itsfatduck/optimizerDuck/issues/29).
 
@@ -74,14 +69,12 @@ This issue is tracked as [GitHub issue #29](https://github.com/itsfatduck/optimi
 
 After a major Windows update, simply re-apply your previous optimizations from the app:
 
-1. Open optimizerDuck and check which optimizations are still applied (yellow toggles)
+1. Open optimizerDuck and check the live card status for changes made outside optimizerDuck
 2. Re-apply any that were reset
-
-Minor monthly updates typically **do not** affect your optimizations.
 
 ## How does this app save the changes it makes?
 
-When you apply an optimization, the application records the changes and saves the original data into a JSON file, intended to easily help you revert your system back to the original state.
+When an optimization saves previous settings, optimizerDuck stores the recorded changes in a JSON backup. **Revert** uses this data to attempt restoration.
 
 These backup files are stored locally at:
 

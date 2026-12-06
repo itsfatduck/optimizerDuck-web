@@ -20,7 +20,7 @@ optimizerDuck interacts with Windows using four different approaches. Here's how
 
 **How optimizerDuck uses it:** When you toggle a setting, optimizerDuck reads or writes specific registry keys. For example, to disable Bing search in the Start Menu, it changes a registry value from 1 to 0.
 
-**Why this matters:** Most Windows optimizations work through registry edits. We only modify well-documented keys that have been tested.
+**Why this matters:** Most Windows optimizations work through registry edits. Open **Details** for the sources and trade-offs associated with an optimization.
 
 - [Microsoft Docs: Registry](https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry)
 - [View Source Code](https://github.com/itsfatduck/optimizerDuck/blob/master/optimizerDuck/Services/System/Primitives/RegistryService.cs)
@@ -76,11 +76,11 @@ Backup files are stored here:
 
 **To undo a change:**
 
-- Click the toggle button again to revert
-- optimizerDuck reads the backup file and restores the original value
+- Turn off the applied optimization when a backup is available
+- optimizerDuck reads the backup file and attempts to restore the recorded values
 - Your system returns to its previous state
 
-You can safely try different optimizations. If something doesn't work as expected, just click to revert it. That's it!
+Review the result after reverting. Retired optimizations with saved data appear in **Legacy Backups**.
 
 ## Open Source
 

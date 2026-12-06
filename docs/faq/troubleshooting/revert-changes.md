@@ -1,12 +1,12 @@
 ---
-description: "Learn how to revert optimizerDuck system changes. Use System Restore, toggle off specific optimizations, fix network or audio issues, and restore missing backup files."
+description: "Learn how to revert optimizerDuck system changes. Review available revert backups, System Restore, and options for missing backup files."
 ---
 
 # Something Broke After Optimizing
 
 > Issues after applying optimizations
 
-If you experience any issues after applying optimizations, don't worry! It is very easy to revert changes back to normal.
+If you run into issues after applying optimizations, check which changes have backups available.
 
 ## Use System Restore
 
@@ -20,7 +20,7 @@ If you created a restore point before applying changes (as recommended), you can
 
 <Card title="Create a restore point first" icon="triangle-exclamation">
 
-Always create a system restore point **before** applying optimizations. This gives you a safety net to revert any changes.
+Always create a system restore point **before** applying optimizations. Keep a separate backup of settings or data that you need to recover.
 
 </Card>
 
@@ -30,7 +30,7 @@ If you know which optimization caused the issue:
 
 1. Open **optimizerDuck**
 2. Find the optimization that may have caused the problem
-3. **Toggle it off** to revert that specific change
+3. Turn off the applied optimization when a backup is available. For **Changed externally**, check **Details** for available actions. Review the result.
 4. Restart your computer
 
 ## Common issues and fixes
@@ -76,7 +76,7 @@ optimizerDuck saves a JSON backup of your original settings before making any ch
 
 If a revert file is accidentally deleted or becomes corrupted:
 
-1. You can still revert changes **manually** by toggling the optimization off: optimizerDuck will restore Windows to its default state for that setting
+1. Look for a copy of the original backup. Without it, optimizerDuck cannot recover the recorded values for that change.
 2. If you created a **System Restore Point** beforehand (recommended), use that as a fallback
 3. If neither option works, you may need to manually reverse the change by searching online for the default Windows value
 

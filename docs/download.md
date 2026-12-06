@@ -1,10 +1,10 @@
 ---
-description: "Download optimizerDuck for Windows 10 and 11. A free, portable, open-source Windows optimization tool. Get the latest executable release with no installation required."
+description: "Download optimizerDuck for Windows 10 and 11. Choose the x64 or ARM64 self-contained executable."
 ---
 
 # Download optimizerDuck
 
-Get the latest version of optimizerDuck for Windows.
+v2.30.0 is distributed as portable x64 and ARM64 executables. Choose the build that matches your Windows PC. The executable bundles the .NET runtime and requests administrator rights at launch.
 
 <GitHubRelease repo="itsfatduck/optimizerDuck" />
 

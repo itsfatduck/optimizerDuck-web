@@ -8,15 +8,12 @@ A common concern with optimization tools is whether they will break other softwa
 
 ## Anti-Cheat Systems (Vanguard, BattlEye, EAC)
 
-**optimizerDuck is safe to use with Anti-Cheat systems.**
-
-We do not inject DLLs, modify kernel memory, or alter game files. The optimizations only change standard Windows settings (like disabling background telemetry or changing power plans).
-- Games like *Valorant* (Vanguard), *CS2* (VAC), and *Apex Legends* (EAC) will **not** flag or ban you for using optimizerDuck.
+Check the game vendor’s requirements before changing Windows security features or services. For example, disabling Memory Integrity changes a security setting that software may depend on.
 
 ## Antivirus Software
 
 Some Antivirus applications (including Windows Defender) might flag optimization tools as "HackTools" or "PUPs" (Potentially Unwanted Programs). 
-- This is a **false positive**. Because the app modifies the Registry and stops background services, heuristic scanners sometimes get overly suspicious.
+- Antivirus detections can have different causes. Verify the download source and investigate the specific detection before running the file.
 - You can read more about this in our [Antivirus False Positive](/docs/faq/troubleshooting/antivirus) troubleshooting guide.
 
 ## Crash Logs
@@ -29,7 +26,7 @@ Logs are stored locally at:
 %localappdata%\optimizerDuck\Crashes\*.log
 ```
 
-These logs contain diagnostic information about the crash and can be shared with the development team for debugging. They do **not** contain any personal data.
+These logs contain diagnostic information about the crash and can be shared with the development team for debugging. Review the log for any information you want to redact before sharing it.
 
 To report a crash:
 
@@ -41,12 +38,6 @@ To report a crash:
 
 Yes. The core functionality of optimizerDuck works entirely offline. The app does not require an internet connection to apply optimizations, revert changes, or use built-in tools like the Startup Manager, Scheduled Tasks, Bloatware Remover, and System Dashboard.
 
-<Card title="Some optimizations require internet" type="warning" icon="triangle-exclamation">
-
-Certain optimizations, such as those that download updated configurations or interact with network drivers, may need an active internet connection. These are clearly tagged with a **"Network connection required"** badge in the app.
-
-</Card>
-
 ## Windows Updates
 
 It is highly recommended to run Windows Update **before** applying optimizations, so your system is on the latest stable build. After updating, you may want to pause updates temporarily to prevent Windows from resetting your optimizations.
@@ -55,7 +46,7 @@ It is highly recommended to run Windows Update **before** applying optimizations
 
 ## Can I use optimizerDuck on Windows Server or other Windows editions?
 
-No. optimizerDuck is designed and tested specifically for Windows 10 (x64) and Windows 11 (x64) consumer editions (Home, Pro, Enterprise). Windows Server editions are not supported, as they use different service configurations and lack certain APIs that optimizerDuck relies on.
+v2.30.0 is distributed as x64 and ARM64 executables for Windows 10 and Windows 11. It requires administrator rights and bundles the .NET runtime. Individual features check Windows build, hardware, or installed components where applicable. The release does not establish a tested matrix for every edition or Windows Server.
 
 Older versions like Windows 7 or 8 are also not supported.
 

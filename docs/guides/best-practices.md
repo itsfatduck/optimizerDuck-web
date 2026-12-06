@@ -9,7 +9,7 @@ optimizerDuck offers dozens of tweaks, but **you don't need to turn on all of th
 Here are our recommended best practices to ensure you get the best performance without breaking your system.
 
 ## 1. Always Create a Restore Point
-Before you begin, always create a Windows System Restore point. If anything goes wrong, you can roll back Windows in just a few minutes.
+Before you begin, always create a Windows System Restore point. Keep a separate backup of important files and settings you need to recover.
 
 ## 2. Don't Check Everything Blindly
 Read the description of the optimization before clicking it. 

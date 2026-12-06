@@ -1,5 +1,5 @@
 ---
-description: "Free up disk space on Windows with optimizerDuck's Disk Cleanup tool. Safely remove temporary files, browser caches, Windows update logs, and system junk."
+description: "Free up disk space on Windows with optimizerDuck's Disk Cleanup tool. Review categories for temporary files, caches, crash dumps, and other cleanup targets."
 ---
 
 # Disk Cleanup
@@ -21,7 +21,7 @@ Over time, this clutter can take up gigabytes of space. Disk Cleanup finds these
 
 In the **Disk Cleanup** tab, optimizerDuck groups junk files into categories. Instead of navigating complex system folders, you get a simple list where each category is clearly explained.
 
-For each item, the interface shows what files are targeted, how much space you will save, and the exact file paths.
+For each item, the interface shows what files are targeted, the estimated space that can be reclaimed, and the exact file paths.
 
 Items with **no reclaimable space** are disabled automatically, so you don't waste time on empty categories.
 
@@ -42,4 +42,4 @@ If you have just cleared some files and want to see updated space estimates for 
 
 Select the categories you want to clean and click **Clean Selected** in the top menu bar.
 
-optimizerDuck will safely delete the junk files. When finished, you will see a notification showing how much disk space was freed up. Easy and clean!
+optimizerDuck attempts to remove the selected files and rescans the categories. Review the result for the space reclaimed.

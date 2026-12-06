@@ -36,7 +36,7 @@ Yes. optimizerDuck is fully open-source under the GPL v3 license, meaning anyone
 
 The app does not collect any telemetry, usage data, or personal information. See the [Privacy Policy](https://github.com/itsfatduck/optimizerDuck/blob/master/PRIVACY.md).
 
-Each optimization comes with a clear risk rating (Safe, Moderate, or Risky) so you know exactly what each change does before applying it. Automatic backups and one-click reverts are built into every change.
+Each optimization has a risk rating (Safe, Caution, or Expert). Read the details and trade-offs before applying it. When a backup is available, optimizerDuck can attempt to restore the recorded changes.
 
 ## Does the app offer more than optimizations?
 
@@ -48,7 +48,7 @@ Yes, optimizerDuck is 100% free and open-source. There are no hidden fees, subsc
 
 ## What versions of Windows are supported?
 
-optimizerDuck supports Windows 10 and Windows 11 (64-bit). Windows 7 and 8 are not supported because they lack the APIs needed for some features to work safely.
+v2.30.0 provides x64 and ARM64 builds for Windows 10 and Windows 11. Individual settings depend on your Windows build, hardware, and installed components.
 
 ## Does optimizerDuck collect my data?
 
@@ -79,7 +79,7 @@ To update manually, simply:
 1. Download the latest version from the [GitHub Releases page](https://github.com/itsfatduck/optimizerDuck/releases)
 2. Replace your existing `.exe` file with the new one
 
-Your revert backups and settings are stored separately in `%localappdata%\optimizerDuck\` and will carry over automatically, so updating will not affect any of your saved configurations.
+Your revert backups and settings are stored separately in `%localappdata%\optimizerDuck\` and remain available when you replace the executable and leave that folder intact. In v2.30.0, backups for retired optimizations appear under **Optimize > Legacy Backups**.
 
 ## Can I build optimizerDuck from source myself?
 

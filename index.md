@@ -31,13 +31,13 @@ features:
     title: Multi-Language Support
     link: /docs/guides/getting-started#changing-language
     linkText: View supported languages
-    details: Available in 14+ languages with community-driven translations. Choose from English, Vietnamese, Chinese, Russian, French, German, Hebrew, Korean, Spanish, Japanese, Polish, Portuguese (Brazil), Turkish, and more.
+    details: Available in 20 languages in v2.30.0, with community-driven translations including Hungarian and Ukrainian.
 
   - icon: screwdriver-wrench
     link: /docs/features/optimize
     linkText: View available features
     title: Windows Optimization Suite
-    details: Optimize your PC with essential Windows tweaks, gaming enhancements, and privacy controls. Includes built-in utilities for startup management, scheduled tasks, and system customization.
+    details: Explore 62 optimizations and 47 Customize settings in v2.30.0. Manage startup apps and scheduled tasks, remove unwanted apps, and review files for cleanup.
 ---
 
 <div class="home-section home-section--notice">

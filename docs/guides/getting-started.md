@@ -25,11 +25,11 @@ Windows is a great operating system. But it is designed for everyone. That means
 
 At the same time, many settings that can improve performance and reduce latency are not enabled by default. Windows prioritizes stability and compatibility over speed.
 
-Optimization is about reducing unnecessary overhead. It helps your PC spend more of its resources on what actually matters. Whether you play games, work, or browse the web, a well-optimized Windows feels noticeably faster and smoother.
+Optimization is about reducing unnecessary overhead. It helps your PC spend more of its resources on what actually matters. Whether you play games, work, or browse the web, the effect of a change depends on your system and workload.
 
 <Card title="Hardware vs Software" icon="lightbulb" link="/docs/guides/why-optimize-windows" linkText="Read the full guide">
 
-Hardware upgrades give your PC more power. Optimization makes sure that power is not wasted.
+Hardware upgrades give your PC more power. Optimization changes how Windows uses the resources available to it.
 
 </Card>
 
@@ -43,18 +43,13 @@ optimizerDuck is a portable application, which means **no installation is requir
 
 <Card title="Run as Administrator" icon="lightbulb">
 
-For optimizerDuck to apply system-level optimizations, it automatically asks for administrator permission when needed. You can also right-click the `.exe` file and select **Run as administrator** if you face any issues.
+For optimizerDuck to apply system-level optimizations, Windows asks for administrator permission at launch. You can also right-click the `.exe` file and select **Run as administrator** if you face any issues.
 
 </Card>
 
 ## Changing Language
 
-<ImagePreview 
-  src="/guides/getting-started/tw.webp" 
-  caption="Traditional Chinese interface of optimizerDuck, translated by abc0922001"
-/>
-
-optimizerDuck supports multiple languages so anyone around the world can use it easily.
+v2.30.0 is available in 20 languages.
 
 | | Language | Native Name | Translator |
 |------|----------|-------------|------------|
@@ -71,10 +66,13 @@ optimizerDuck supports multiple languages so anyone around the world can use it 
 | 🇯🇵 | Japanese | 日本語 | [zerofrip](https://github.com/zerofrip) |
 | 🇵🇱 | Polish | Polski | [dudus2000](https://github.com/dudus2000) |
 | 🇧🇷 | Portuguese (Brazil) | Português (Brasil) | [mhanelia](https://github.com/mhanelia) |
+| 🇭🇺 | Hungarian | Magyar | [kigyocsaba](https://github.com/kigyocsaba) |
+| 🇺🇦 | Ukrainian | Українська | [mxsn997](https://github.com/mxsn997) |
 | 🇹🇷 | Turkish | Türkçe | [melut42](https://github.com/melut42) |
 | 🇸🇦 | Arabic | العربية | [s5xx5s](https://github.com/s5xx5s) |
 | 🇮🇩 | Indonesian | Bahasa Indonesia | [nekowawolf](https://github.com/nekowawolf) |
 | 🇮🇹 | Italian | Italiano | [bandrea83](https://github.com/bandrea83) |
+| 🇮🇷 | Persian | فارسی | [NimaHp](https://github.com/NimaHp) |
 
 **How to change the language:**
 
@@ -82,7 +80,6 @@ optimizerDuck supports multiple languages so anyone around the world can use it 
 2. Navigate to the **Settings** tab from the navigation bar.
 3. Look for the **Language** card and its dropdown menu.
 4. Select your preferred language.
-5. Restart the application to apply the changes.
 
 <Card title="Recommended Language" icon="circle-info">
 
@@ -108,10 +105,10 @@ For more details, visit the [Community](/docs/community) page.
 
 ## Get Started with Optimization
 
-Here are the main features you can explore:
+The **Dashboard** shows hardware and Windows information. Here are the other pages you can explore:
 
 - [Customize](/docs/features/customize) - Toggle built-in Windows behaviors such as taskbar, desktop, Explorer, and gaming options.
-- [Optimize](/docs/features/optimize) - Improve overall system performance.
+- [Optimize](/docs/features/optimize) - Check live status, read trade-offs, and choose what to apply.
 - [Bloatware](/docs/features/bloatware) - Remove unwanted pre-installed applications.
 - [Startup Manager](/docs/features/startup-manager) - Control and manage startup programs.
 - [Scheduled Tasks](/docs/features/scheduled-tasks) - Manage scheduled tasks.
@@ -132,11 +129,11 @@ Before you dive into optimizing your Windows system, please keep the following t
 
 <Card title="Create a Restore Point" type="warning" icon="triangle-exclamation">
 
-Always create a Windows System Restore Point or a backup before applying system optimizations. This ensures you can revert changes instantly if something doesn't work as expected.
+Always create a Windows System Restore Point or a backup before applying system optimizations. Keep the backup available in case you need to recover.
 
 </Card>
 
-- **Restart Your PC:** Remember to restart your computer after applying optimizations so that all registry and system changes take effect properly.
+- **Restart Your PC:** Restart Windows when the optimization details say a restart is required.
 - **Check for Updates:** Although optimizerDuck updates frequently, check the GitHub repository for new releases to benefit from the latest features and bug fixes.
 
 ## Disclaimer

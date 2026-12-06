@@ -1,5 +1,5 @@
 ---
-description: "How to uninstall optimizerDuck and revert system changes. Step-by-step guide to safely undo all Windows optimizations and completely remove the portable app."
+description: "How to uninstall optimizerDuck and revert system changes. Review available revert backups and remove the portable app."
 ---
 
 # Uninstalling & Reverting
@@ -12,13 +12,13 @@ If you want to restore your computer to its original state before using optimize
 
 1. Open **optimizerDuck**.
 2. Navigate to the **Optimize** tab.
-3. Select the optimizations you want to undo and click the toggle switch to turn it off.
+3. Turn off an applied optimization if its backup is available, or check **Details** for other available actions. Also check **Legacy Backups** for retired optimizations, and review each result before removing app data.
 4. Wait for the application to restore the original Registry keys, services, and settings.
 5. **Restart your PC** to ensure all restored settings take effect.
 
 <Card title="Revert before deleting" type="warning" icon="triangle-exclamation">
 
-If you delete the app and its data folder before reverting, you will lose the JSON backups of your original settings. You can still revert manually, but the one-click restore won't work.
+If you delete the app and its data folder before reverting, you will lose the JSON backups of your original settings. Recover the backup or use a separate restore point or system backup if available.
 
 </Card>
 

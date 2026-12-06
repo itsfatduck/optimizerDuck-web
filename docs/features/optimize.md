@@ -1,48 +1,43 @@
 ---
-description: "Optimize Windows performance and privacy with optimizerDuck. Apply proven tweaks for gaming, network latency, privacy, and overall system responsiveness."
+description: "Explore the Windows optimization catalog in optimizerDuck v2.30.0. Read live status, review trade-offs, choose options, and use saved revert backups."
 ---
 
 # Optimize
 
-Here is how to optimize your Windows system using optimizerDuck.
+In v2.30.0, **Optimize** contains 62 optimizations across seven categories.
+The available cards depend on your Windows build, hardware, and installed components.
 
-## What is Optimization?
-
-Optimization means changing system settings so your PC runs faster, uses less resources, and protects your privacy better. Windows comes with many default settings for general use, data collection, or features that not everyone needs.
-
-In optimizerDuck, "Optimization" covers network settings, privacy, registry tweaks, and background services. Turning on these tweaks reduces lag, frees up CPU and RAM, and stops Windows from sending background diagnostic data.
-
-Learn more: [FAQ: Optimizing](/docs/faq/optimizing#how-are-these-optimizations-applied) or [Wikipedia](https://en.wikipedia.org/wiki/Optimization_(computer_science)).
+| Category | Optimizations | Examples |
+|---|---:|---|
+| Performance | 11 | Service host grouping, File Explorer folder discovery, and network adapter power saving |
+| Security & Privacy | 17 | Location tracking, diagnostic logging, and automatic BitLocker encryption |
+| GPU | 8 | Vendor-specific AMD, NVIDIA, and Intel settings |
+| Power Management | 5 | Hibernation, Fast Startup, and Modern Standby networking |
+| Bloatware & Services | 5 | Optional feature services, Windows Search indexing, and Edge background startup |
+| User Experience | 9 | Menu hover delay, Start menu web search, and Open With suggestions |
+| AI | 7 | Recall, Click To Do, Copilot, AI Fabric, and AI features in Edge, Paint, and Notepad |
 
 ## Apply an optimization
 
-<ImagePreview 
-  src="/features/optimize/apply.webp" 
-  caption="Optimization items organized into grid sections"
-/>
+1. Open **Optimize** and choose a category.
+2. Open **Details** to review what the change targets, sources, trade-offs, and any restart or Group Policy notice.
+3. Review the risk rating (**Safe**, **Caution**, or **Expert**) and turn on the card’s switch. Expert changes and changes flagged for confirmation open a warning dialog.
+4. When options are offered, choose which to apply. **Disable Optional Feature Services** lets you select service groups. **Disable Hibernation & Fast Startup** lets you choose Fast Startup only or full hibernation. Use **Reconfigure** to revisit your choices.
+5. Follow the restart notice if one appears.
 
-When you open the **Optimize** tab, you see an organized grid of system enhancements grouped by category.
-
-Each card describes exactly how the tweak affects your system, and tags let you filter by goal: gaming, network, privacy, and more.
-
-optimizerDuck also displays **Windows10Only** and **Windows11Only** tags on optimizations that are specific to a particular version, so you can see at a glance whether a tweak applies to your system.
-
-Every tweak has a clear safety rating: **Safe**, **Caution**, or **Expert**. This helps you know what is safe to turn on, even if you are not a tech expert.
-
-To turn on a tweak, just click its **toggle switch**. A quick progress dialog will appear. Once finished, the switch turns yellow. That's it!
-
-<Card title="Some optimizations require an internet connection" type="warning" icon="triangle-exclamation">
-
-Certain optimizations, specifically those that download updated configurations or interact with network drivers, need an active internet connection to be successfully applied. You will see a **"Network connection required"** tag with a Wi-Fi icon below the optimization name if this is the case.
-
-</Card>
-
-<Card title="Remember to restart your computer" type="warning" icon="triangle-exclamation">
-
-Windows needs a restart to apply changes to the registry and background services. After applying your tweaks, simply restart your PC to see the difference.
-
-</Card>
+Cards check live Windows settings. **Already optimal** means Windows already
+matches the target without a saved backup. **Changed externally** means the
+current state differs from what optimizerDuck previously applied. Open
+**Details** to review the actions available for that card.
 
 ## Revert an optimization
 
-Don't worry, none of these changes are permanent! If you run into any issues or simply change your mind, you can undo it right away. Just open the app, find the tweak, and click the toggle switch to turn it off. optimizerDuck will restore your original settings immediately.
+Turn off an applied optimization when a saved backup is available. If the card shows **Changed externally**, open **Details** and review the available actions. Reverting attempts to restore the
+recorded changes. Check the reported result, since Windows permissions, current
+system state, or missing backup data can prevent a complete restore.
+
+Open **Legacy Backups** under **Optimize** to review backups for retired
+optimizations. Keep any backup you still need for a later revert.
+
+See the [v2.30.0 release notes](https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.30.0)
+for the changes in this release.

@@ -69,7 +69,7 @@ const getAssetArch = (name) => {
 
 const platformLabel = (arch) =>
   ({
-    ARM64: "Windows 11 on ARM",
+    ARM64: "Windows on ARM · 64-bit",
     x64: "Windows 10 & 11 · 64-bit",
     x86: "Windows 10 & 11 · 32-bit",
   })[arch] || "Windows";
@@ -219,8 +219,7 @@ onUnmounted(() => window.removeEventListener("keydown", onDialogKeydown));
       </div>
 
       <p v-if="otherAssets.length" class="gh-download__hint">
-        Most Intel and AMD PCs use the 64-bit build. ARM64 is only for Snapdragon
-        Windows devices.
+        Choose x64 for Intel or AMD PCs and ARM64 for Windows PCs with ARM processors.
       </p>
     </section>
 

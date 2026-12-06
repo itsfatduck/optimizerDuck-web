@@ -4,7 +4,7 @@ import { OG_IMAGE_ALT, OG_IMAGE_URL, PROD_URL, SITE_DESCRIPTION } from "./site";
 // Fallback descriptions for pages without frontmatter description.
 const PAGE_DESCRIPTIONS: Record<string, string> = {
   "docs/download":
-    "Download optimizerDuck for Windows 10 and 11. Free, portable Windows optimization tool. No installation needed. Get the latest release.",
+    "Download optimizerDuck for Windows 10 and 11. Choose the x64 or ARM64 portable executable. No runtime installation needed.",
   "docs/changelog":
     "See all optimizerDuck release notes, version history, bug fixes, and new features. Stay up to date with the latest improvements.",
   "docs/community":
@@ -16,17 +16,17 @@ const PAGE_DESCRIPTIONS: Record<string, string> = {
   "docs/guides/best-practices":
     "Best practices for Windows optimization with optimizerDuck. Safe tweaks for gamers, office users, developers, and daily PC use.",
   "docs/guides/uninstall":
-    "How to uninstall optimizerDuck and revert system changes. Step-by-step guide to safely undo all optimizations and remove the portable app.",
+    "How to uninstall optimizerDuck and revert system changes. Review available revert backups and remove the portable app.",
   "docs/features/optimize":
-    "Optimize Windows performance and privacy with optimizerDuck. Apply tweaks for gaming, network, latency, and system responsiveness.",
+    "Optimize Windows performance and privacy with optimizerDuck. Review live Windows state, risk ratings, and options before applying optimizations.",
   "docs/features/customize":
     "Customize Windows appearance and behavior with optimizerDuck. Tweak desktop icons, taskbar, Explorer, gaming settings, and system features.",
   "docs/features/bloatware":
-    "Remove Windows bloatware and pre-installed apps with optimizerDuck. Free up disk space and improve system performance safely.",
+    "Remove Windows bloatware and pre-installed apps with optimizerDuck. Review package details and risk labels before removal.",
   "docs/features/startup-manager":
-    "Manage Windows startup programs with optimizerDuck's Startup Manager. Disable unnecessary startup apps to speed up boot time.",
+    "Manage Windows startup programs with optimizerDuck's Startup Manager. Review and manage entries configured to run at sign-in.",
   "docs/features/scheduled-tasks":
-    "Manage Windows Scheduled Tasks with optimizerDuck. Disable or remove unnecessary automated processes and improve system performance.",
+    "Manage Windows Scheduled Tasks with optimizerDuck. Review and manage Windows scheduled tasks.",
   "docs/features/disk-cleanup":
     "Free up disk space on Windows with optimizerDuck's Disk Cleanup tool. Remove temporary files, browser caches, and system junk safely.",
   "docs/faq/general":
@@ -34,7 +34,7 @@ const PAGE_DESCRIPTIONS: Record<string, string> = {
   "docs/faq/optimizing":
     "Frequently asked questions about Windows optimization with optimizerDuck. Performance benefits, risks, FPS impact, and how optimizations work.",
   "docs/faq/compatibility":
-    "optimizerDuck compatibility guide. Anti-cheat systems, antivirus conflicts, offline use, Windows Server support, and work environment safety.",
+    "optimizerDuck compatibility guide. Anti-cheat systems, antivirus conflicts, offline use, Windows versions, x64 and ARM64 releases, and work environments.",
   "docs/faq/troubleshooting":
     "Troubleshooting guide for optimizerDuck. Fix SmartScreen warnings, antivirus false positives, download issues, app crashes, and slow performance.",
   "docs/faq/troubleshooting/antivirus":
@@ -44,7 +44,7 @@ const PAGE_DESCRIPTIONS: Record<string, string> = {
   "docs/faq/troubleshooting/download":
     "Fix optimizerDuck download issues. Browser blocks, SmartScreen warnings, manual GitHub download, cache clearing, and connectivity checks.",
   "docs/faq/troubleshooting/revert-changes":
-    "Revert optimizerDuck system changes. Use System Restore, toggle off optimizations, fix network or audio issues, and restore missing backup files.",
+    "Revert optimizerDuck system changes. Review available revert backups, System Restore, and options for missing backup files.",
   "docs/faq/troubleshooting/slow-performance":
     "Fix optimizerDuck running slowly or being unresponsive. Close programs, free disk space, manage startup, re-download the app.",
   "docs/faq/troubleshooting/smartscreen":
@@ -69,12 +69,12 @@ const SEO_TITLES: Record<string, string> = {
   "docs/changelog": "optimizerDuck Changelog & Release History",
   "docs/community": "optimizerDuck Community on Discord & GitHub",
   "docs/thanks": "optimizerDuck Supporters & Contributors",
-  "docs/features/optimize": "Windows Optimization Tweaks for Gaming, Privacy & Speed",
+  "docs/features/optimize": "Windows Optimization Catalog, Risks & Revert Options",
   "docs/features/customize": "Windows Customization: Taskbar, Explorer & Desktop Tweaks",
   "docs/features/bloatware": "Remove Windows Bloatware & Pre-installed Apps",
   "docs/features/startup-manager": "Windows Startup Manager: Speed Up Boot Time",
   "docs/features/scheduled-tasks": "Windows Scheduled Tasks: Disable Unneeded Jobs",
-  "docs/features/disk-cleanup": "Windows Disk Cleanup: Free Space Safely",
+  "docs/features/disk-cleanup": "Windows Disk Cleanup: Review and Remove Files",
   "docs/guides/getting-started": "Getting Started with optimizerDuck",
   "docs/guides/why-optimize-windows": "Why Optimize Windows? Benefits & Risks",
   "docs/guides/how-it-works": "How optimizerDuck Works",

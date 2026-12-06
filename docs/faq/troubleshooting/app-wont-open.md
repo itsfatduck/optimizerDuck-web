@@ -14,7 +14,7 @@ Make sure your system meets the minimum requirements:
 
 | Requirement     | Details                                                |
 | --------------- | ------------------------------------------------------ |
-| **OS**          | Windows 10 or Windows 11 (64-bit)                      |
+| **OS**          | Windows 10 or Windows 11 (x64 or ARM64)                      |
 | **Permissions** | Administrator privileges required                      |
 | **Disk space**  | At least 100 MB free on your system drive (usually C:) |
 

@@ -132,8 +132,8 @@ After installing your software and drivers, use optimizerDuck's built-in tools t
 
 Yes, when done carefully. optimizerDuck is built around safety:
 
-- Every change creates a backup file. You can revert any tweak with one click.
-- Each optimization has a risk rating: Safe, Moderate, or Risky.
+- **Revert** attempts to restore recorded settings when an optimization has a backup.
+- Each optimization has a risk rating: Safe, Caution, or Expert.
 - The app does not apply anything automatically. You choose what to change.
 - It suggests creating a System Restore Point before your first optimization.
 
