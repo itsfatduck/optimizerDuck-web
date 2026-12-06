@@ -1,7 +1,7 @@
 import type { DefaultTheme } from "vitepress";
+import { SITE_DESCRIPTION } from "./site";
 
-export const META_DESCRIPTION =
-  "Free, open-source Windows optimization tool for performance, privacy, and simplicity.";
+export const META_DESCRIPTION = SITE_DESCRIPTION;
 
 export const searchLocale: Record<
   string,
