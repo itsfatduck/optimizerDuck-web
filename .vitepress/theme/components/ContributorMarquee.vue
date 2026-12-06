@@ -144,7 +144,6 @@ function onLeave() {
 }
 
 
-/* ── Loading / Error ── */
 .cm-loading,
 .cm-error {
   color: var(--vp-c-text-2);
@@ -164,14 +163,12 @@ function onLeave() {
   to { transform: rotate(360deg); }
 }
 
-/* ── Container ── */
 .cm-container {
   position: relative;
   min-height: 100px;
   contain: content;
 }
 
-/* ── Static grid ── */
 .cm-static {
   display: flex;
   justify-content: center;
@@ -189,7 +186,6 @@ function onLeave() {
   pointer-events: none;
 }
 
-/* ── Marquee wrapper ── */
 .cm-marquee-wrapper {
   opacity: 0;
   transition: opacity 0.5s ease;
@@ -252,7 +248,6 @@ function onLeave() {
   }
 }
 
-/* ── Individual item ── */
 .cm-item {
   display: flex;
   flex-direction: column;

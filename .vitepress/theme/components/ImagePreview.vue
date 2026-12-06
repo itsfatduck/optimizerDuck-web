@@ -138,7 +138,6 @@ function onBackdropClick(e) {
 </template>
 
 <style scoped>
-/* ─── Thumbnail & Figure ─── */
 .image-preview {
   margin: 1.75rem auto;
   width: 100%;
@@ -234,7 +233,6 @@ function onBackdropClick(e) {
   line-height: 1.5;
 }
 
-/* ─── Native Modal Dialog ─── */
 .preview-dialog {
   position: fixed;
   inset: 0;
@@ -290,7 +288,6 @@ function onBackdropClick(e) {
   opacity: 0 !important;
 }
 
-/* ─── Dialog Top Bar ─── */
 .dialog-bar {
   display: flex;
   align-items: center;
@@ -340,7 +337,6 @@ function onBackdropClick(e) {
   outline-offset: 2px;
 }
 
-/* ─── Dialog Viewport & Image ─── */
 .dialog-viewport {
   flex: 1;
   display: flex;
@@ -363,7 +359,6 @@ function onBackdropClick(e) {
   cursor: default;
 }
 
-/* ─── Dialog Footer ─── */
 .dialog-footer {
   display: flex;
   align-items: center;
@@ -383,7 +378,6 @@ function onBackdropClick(e) {
   backdrop-filter: blur(8px);
 }
 
-/* ─── Responsive & Accessibility ─── */
 @media (max-width: 640px) {
   .dialog-bar {
     padding: 12px 14px;

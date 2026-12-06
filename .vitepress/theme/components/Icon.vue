@@ -1,6 +1,31 @@
 <script setup>
 import { computed } from 'vue'
-import * as Icons from '@lucide/vue'
+import {
+  ArrowDown,
+  ArrowRight,
+  ArrowUpRight,
+  BookOpen,
+  Calendar,
+  ChevronDown,
+  ChevronRight,
+  ChevronUp,
+  CircleAlert,
+  Download,
+  CircleHelp,
+  Code,
+  ExternalLink,
+  FileText,
+  Globe,
+  Lightbulb,
+  LoaderCircle,
+  Plus,
+  ShieldAlert,
+  SquarePen,
+  Star,
+  TriangleAlert,
+  Wrench,
+  X,
+} from '@lucide/vue'
 
 const props = defineProps({
   name: { type: String, required: true },
@@ -8,34 +33,34 @@ const props = defineProps({
 })
 
 const lucideMap = {
-  calendar: Icons.Calendar,
-  code: Icons.Code,
-  'arrow-up-right-from-square': Icons.ExternalLink,
-  'arrow-down': Icons.ArrowDown,
-  'arrow-right': Icons.ArrowRight,
-  'arrow-up-right': Icons.ArrowUpRight,
-  download: Icons.Download,
-  'chevron-right': Icons.ChevronRight,
-  'file-lines': Icons.FileText,
-  'chevron-down': Icons.ChevronDown,
-  'chevron-up': Icons.ChevronUp,
-  xmark: Icons.X,
-  book: Icons.BookOpen,
-  spinner: Icons.LoaderCircle,
-  plus: Icons.Plus,
-  'circle-info': Icons.CircleHelp,
-  lightbulb: Icons.Lightbulb,
-  'triangle-exclamation': Icons.TriangleAlert,
-  'circle-exclamation': Icons.CircleAlert,
-  'pen-to-square': Icons.SquarePen,
-  star: Icons.Star,
-  'shield-exclamation': Icons.ShieldAlert,
-  wrench: Icons.Wrench,
-  'screwdriver-wrench': Icons.Wrench,
-  globe: Icons.Globe,
+  calendar: Calendar,
+  code: Code,
+  'arrow-up-right-from-square': ExternalLink,
+  'arrow-down': ArrowDown,
+  'arrow-right': ArrowRight,
+  'arrow-up-right': ArrowUpRight,
+  download: Download,
+  'chevron-right': ChevronRight,
+  'file-lines': FileText,
+  'chevron-down': ChevronDown,
+  'chevron-up': ChevronUp,
+  xmark: X,
+  book: BookOpen,
+  spinner: LoaderCircle,
+  plus: Plus,
+  'circle-info': CircleHelp,
+  lightbulb: Lightbulb,
+  'triangle-exclamation': TriangleAlert,
+  'circle-exclamation': CircleAlert,
+  'pen-to-square': SquarePen,
+  star: Star,
+  'shield-exclamation': ShieldAlert,
+  wrench: Wrench,
+  'screwdriver-wrench': Wrench,
+  globe: Globe,
 }
 
-const iconComponent = computed(() => lucideMap[props.name] || Icons.CircleHelp)
+const iconComponent = computed(() => lucideMap[props.name] || CircleHelp)
 </script>
 
 <template>

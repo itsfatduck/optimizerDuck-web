@@ -235,7 +235,6 @@ async function copyAddress(id: string, address: string) {
   }
 }
 
-/* ── Card (Single hairline, no multi-border highlight) ── */
 .cd-card {
   position: relative;
   border-radius: 12px;
@@ -260,7 +259,6 @@ async function copyAddress(id: string, address: string) {
   min-width: 0;
 }
 
-/* ── Header ── */
 .cd-header {
   display: flex;
   align-items: center;
@@ -326,7 +324,6 @@ async function copyAddress(id: string, address: string) {
   font-weight: 600;
 }
 
-/* ── QR Section ── */
 .cd-qr-area {
   display: flex;
   flex-direction: column;
@@ -376,7 +373,6 @@ async function copyAddress(id: string, address: string) {
   color: var(--vp-c-brand-1);
 }
 
-/* ── 1-Click Copy Address Container ── */
 .cd-address-container {
   display: flex;
   align-items: center;

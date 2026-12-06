@@ -523,14 +523,12 @@ const getAssetArch = (name) => {
 </template>
 
 <style scoped>
-/* ── Changelog Container ── */
 .gh-changelog {
   display: flex;
   flex-direction: column;
   gap: 2rem;
 }
 
-/* ── Release Item ── */
 .gh-cl-item {
   padding-top: 2rem;
   border-top: 1px solid var(--vp-c-divider);
@@ -578,7 +576,6 @@ const getAssetArch = (name) => {
   color: var(--vp-c-brand-1);
 }
 
-/* ── Tags ── */
 .gh-cl-item__tags {
   display: flex;
   align-items: center;
@@ -608,7 +605,6 @@ const getAssetArch = (name) => {
   color: var(--vp-c-warning-1);
 }
 
-/* ── Meta ── */
 .gh-cl-item__meta {
   display: inline-flex;
   align-items: center;
@@ -636,7 +632,6 @@ const getAssetArch = (name) => {
   flex-shrink: 0;
 }
 
-/* ── Preview Card ── */
 .gh-cl-preview {
   display: flex;
   flex-direction: column;
@@ -710,7 +705,6 @@ const getAssetArch = (name) => {
   transform: translateX(2px);
 }
 
-/* ── Expanded Body ── */
 .gh-cl-expanded-wrap {
   margin-top: 0;
 }
@@ -788,7 +782,6 @@ const getAssetArch = (name) => {
   padding-left: 1.5rem;
 }
 
-/* ── Assets Section ── */
 .gh-cl-assets {
   margin-top: 1.25rem;
   padding-top: 1.25rem;
@@ -975,7 +968,6 @@ const getAssetArch = (name) => {
   }
 }
 
-/* ── Collapse Button ── */
 .gh-cl-collapse {
   display: inline-flex;
   align-items: center;
@@ -998,7 +990,6 @@ const getAssetArch = (name) => {
   transform: translateY(-1px);
 }
 
-/* ── Load More ── */
 .gh-cl-load-more {
   text-align: center;
   padding: 1.5rem 0 0.5rem;
@@ -1035,7 +1026,6 @@ const getAssetArch = (name) => {
   cursor: not-allowed;
 }
 
-/* ── Loading / Error ── */
 .gh-cl-loading {
   display: flex;
   align-items: center;
@@ -1053,7 +1043,6 @@ const getAssetArch = (name) => {
   font-size: 0.88rem;
 }
 
-/* ── Dialog ── */
 .gh-dialog-backdrop {
   position: fixed;
   inset: 0;
@@ -1238,7 +1227,6 @@ const getAssetArch = (name) => {
   color: var(--vp-c-brand-1);
 }
 
-/* ── Dialog Transitions ── */
 .dialog-enter-active { transition: opacity 0.2s ease; }
 .dialog-leave-active { transition: opacity 0.15s ease; }
 .dialog-enter-from,
@@ -1280,7 +1268,6 @@ const getAssetArch = (name) => {
 
 <!-- Custom TOC styles — injected outside scoped, so added globally in style.css -->
 <style>
-/* ── Custom TOC (gh-toc) ── */
 .gh-toc .outline-title {
   font-size: 0.8rem;
   font-weight: 700;
